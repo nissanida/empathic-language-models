@@ -1,0 +1,23 @@
+# Core deps for the reward-model, response-model and analysis notebooks.
+# These notebooks are written for Google Colab (GPU). Versions are minimums.
+#
+# NOTE: the PPO RL stage (rl_ppo/) needs a SEPARATE, pinned environment
+# (trl==0.9.6, transformers==4.46.3, peft==0.13.2, accelerate==0.34.2).
+# Do NOT install it into this env — see rl_ppo/README.md.
+#
+# human_eval/ (the Streamlit study app) has its own requirements.txt.
+
+torch>=2.2
+transformers>=4.46
+peft>=0.13
+trl>=0.9
+datasets>=2.19
+accelerate>=0.34
+scikit-learn>=1.4
+pandas>=2.2
+numpy>=1.26
+scipy>=1.13
+matplotlib>=3.8
+seaborn>=0.13
+spacy>=3.7
+huggingface_hub>=0.24

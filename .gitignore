@@ -1,0 +1,38 @@
+# ── Model weights (too big for GitHub, see READMEs for how to obtain/retrain) ──
+*.pth
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+
+# ── Data (raw participant data is not redistributed — see data/README.md) ──
+*.csv
+*.xlsx
+*.xls
+
+# ── Secrets / credentials ──
+**/.streamlit/secrets.toml
+service_account*.json
+*credentials*.json
+gen-lang-client*.json
+.env
+# keep the template
+!**/.streamlit/secrets.toml.example
+
+# ── Python ──
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+
+# ── Reports / office docs (content summarized in docs/) ──
+*.pdf
+*.pptx
+*.docx
+
+# ── OS / editor ──
+.DS_Store
+.idea/
+.vscode/
