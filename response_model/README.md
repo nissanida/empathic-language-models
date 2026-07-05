@@ -1,5 +1,7 @@
 # Response Model
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nissanida/empathic-language-models/blob/main/response_model/gen_response_model.ipynb)
+
 Given a *story*, generate an **empathic response**.
 
 - **Base:** `meta-llama/Llama-3.2-1B-Instruct`.

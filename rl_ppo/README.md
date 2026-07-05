@@ -1,5 +1,7 @@
 # PPO RL Fine-Tuning — Empathy Policy
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nissanida/empathic-language-models/blob/main/rl_ppo/ppo_empathy_training.ipynb)
+
 ## What this is
 
 Reinforcement learning loop that takes the Semester A SFT model and pushes it further

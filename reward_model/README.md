@@ -1,5 +1,7 @@
 # Reward Model
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nissanida/empathic-language-models/blob/main/reward_model/improved_reward_model.ipynb)
+
 Given a *story + response*, predict an **empathy score in [0, 10]**. This is the reward
 signal the response model is optimized against.
 

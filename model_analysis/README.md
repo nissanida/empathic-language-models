@@ -1,5 +1,7 @@
 # Reward-Model Analysis (Semester B, Part A)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nissanida/empathic-language-models/blob/main/model_analysis/hypotheses_analysis.ipynb)
+
 Probing the Semester A reward model to (a) prove it learns a genuine empathy signal and
 (b) find structural weaknesses worth fixing. This drove the oversampling and PPO work that
 followed — see [docs/semester-b.md](../docs/semester-b.md).

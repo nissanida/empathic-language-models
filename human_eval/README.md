@@ -1,5 +1,7 @@
 # Human Evaluation Study
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nissanida/empathic-language-models/blob/main/human_eval/analysis/friedman_analysis.ipynb)
+
 The final, ground-truth check: do *humans* rate our RL-tuned responses as more empathic?
 A Streamlit app collects empathy ratings; a Friedman test analyzes them.
 
